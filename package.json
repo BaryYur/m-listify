@@ -18,16 +18,6 @@
     "redis:logs": "docker compose logs -f redis",
     "type-check": "turbo run type-check"
   },
-  "lint-staged": {
-    "backend/src/**/*.ts": [
-      "prettier --write",
-      "eslint --fix --config backend/eslint.config.mjs"
-    ],
-    "frontend/src/**/*.{js,jsx,ts,tsx,css,scss}": [
-      "prettier --write",
-      "eslint --config frontend/eslint.config.js --fix"
-    ]
-  },
   "devDependencies": {
     "@commitlint/cli": "^21.2.4",
     "@commitlint/config-conventional": "^21.2.4",
