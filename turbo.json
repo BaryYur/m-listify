@@ -1,5 +1,6 @@
 {
   "$schema": "https://v2-11-7.turborepo.dev/schema.json",
+  "agentGuidance": false,
   "tasks": {
     "build": {
       "dependsOn": [
@@ -30,6 +31,12 @@
     "test": {
       "dependsOn": [
         "^test"
+      ],
+      "outputs": []
+    },
+    "type-check": {
+      "dependsOn": [
+        "^type-check"
       ],
       "outputs": []
     }
