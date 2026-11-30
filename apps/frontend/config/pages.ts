@@ -1,6 +1,8 @@
 export const pageRoutes = {
-  signIn: "sign-in",
-  signUp: "sign-up",
+  auth: "auth",
+  signIn: "auth/sign-in",
+  signUp: "auth/sign-up",
+  forgotPassword: "auth/forgot-password",
   landing: "landing",
   app: {
     index: "/",
